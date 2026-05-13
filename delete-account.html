@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Delete Account – MV Accountancy</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #f0f4f8;
+      color: #333;
+      min-height: 100vh;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1a237e, #1565c0);
+      color: white;
+      padding: 32px 20px;
+      text-align: center;
+    }
+
+    header h1 { font-size: 26px; margin-bottom: 6px; }
+    header p  { font-size: 14px; opacity: 0.85; }
+
+    .container {
+      max-width: 700px;
+      margin: 40px auto;
+      padding: 0 16px 60px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 28px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    }
+
+    .card h2 {
+      font-size: 17px;
+      color: #1a237e;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .card h2 .icon {
+      width: 32px; height: 32px;
+      border-radius: 8px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 16px;
+      flex-shrink: 0;
+    }
+
+    ol, ul { padding-left: 20px; }
+    ol li, ul li { margin-bottom: 10px; line-height: 1.6; font-size: 15px; }
+    strong { color: #1a237e; }
+
+    .warning {
+      background: #fff3e0;
+      border-left: 4px solid #f57c00;
+      border-radius: 0 8px 8px 0;
+      padding: 14px 16px;
+      font-size: 14px;
+      line-height: 1.6;
+      margin-top: 8px;
+    }
+
+    .deleted { color: #b71c1c; }
+    .kept    { color: #2e7d32; }
+
+    .contact-link {
+      color: #1565c0;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    footer {
+      text-align: center;
+      color: #999;
+      font-size: 12px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Account Deletion Request</h1>
+    <p>MV Accountancy – Data Removal Policy</p>
+  </header>
+
+  <div class="container">
+
+    <!-- Steps card -->
+    <div class="card">
+      <h2>
+        <span class="icon" style="background:#e8eaf6;">📱</span>
+        How to Delete Your Account (In-App)
+      </h2>
+      <ol>
+        <li>Open the <strong>MV Accountancy</strong> app on your device.</li>
+        <li>Tap the <strong>Settings</strong> option from the bottom navigation bar.</li>
+        <li>Scroll down and tap the <strong>Delete Account</strong> button.</li>
+        <li>A confirmation dialog will appear warning you that all data will be removed.</li>
+        <li>Tap <strong>OK</strong> to permanently delete your account and all associated data.</li>
+      </ol>
+    </div>
+
+    <!-- What is deleted -->
+    <div class="card">
+      <h2>
+        <span class="icon" style="background:#ffebee;">🗑️</span>
+        <span class="deleted">Data That Will Be Deleted</span>
+      </h2>
+      <ul>
+        <li>Your full name and account profile</li>
+        <li>Your login credentials (email &amp; password)</li>
+        <li>All transactions you have recorded</li>
+        <li>All reminders you have set</li>
+        <li>Your phone number linked to the account</li>
+      </ul>
+    </div>
+
+    <!-- What is kept -->
+    <div class="card">
+      <h2>
+        <span class="icon" style="background:#e8f5e9;">🔒</span>
+        <span class="kept">Data That Is Retained</span>
+      </h2>
+      <ul>
+        <li>
+          Your <strong>User ID slot</strong> is kept in our system and marked as
+          <em>unregistered</em> so it can be reassigned by the administrator.
+          No personal data is stored against it after deletion.
+        </li>
+      </ul>
+    </div>
+
+    <!-- Warning -->
+    <div class="card">
+      <h2>
+        <span class="icon" style="background:#fff8e1;">⚠️</span>
+        Important Notice
+      </h2>
+      <div class="warning">
+        Account deletion is <strong>immediate and permanent</strong>. Once deleted,
+        your data cannot be recovered. If you are unsure, consider logging out
+        instead of deleting your account.
+      </div>
+    </div>
+
+    <!-- Contact -->
+    <div class="card">
+      <h2>
+        <span class="icon" style="background:#e3f2fd;">✉️</span>
+        Need Help?
+      </h2>
+      <p style="font-size:15px; line-height:1.7;">
+        If you are unable to access the app or need assistance with account
+        deletion, please contact us directly at:<br/><br/>
+        <a class="contact-link" href="mailto:arslan.amazon.pk@gmail.com">
+          arslan.amazon.pk@gmail.com
+        </a>
+        <br/><br/>
+        We will process your request within <strong>7 business days</strong>.
+      </p>
+    </div>
+
+    <footer>© 2026 MV Accountancy. All rights reserved.</footer>
+  </div>
+
+</body>
+</html>
