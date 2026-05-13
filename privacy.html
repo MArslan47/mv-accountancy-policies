@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Privacy Policy – MV Accountancy</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet"/>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      min-height: 100vh;
+      background: linear-gradient(160deg, #a8d8f0 0%, #b8c8e8 40%, #c4b8e0 100%);
+    }
+
+    /* HEADER */
+    .header {
+      background: linear-gradient(135deg, #00c8f0 0%, #00a8d8 100%);
+      padding: 40px 20px 30px;
+      text-align: center;
+    }
+
+    .header-logo {
+      width: 52px;
+      height: 52px;
+      margin: 0 auto 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .header-logo svg {
+      width: 52px;
+      height: 52px;
+      filter: drop-shadow(0 2px 6px rgba(0,0,0,0.18));
+    }
+
+    .header h1 {
+      color: #fff;
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      text-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    }
+
+    .header p {
+      color: rgba(255,255,255,0.92);
+      font-size: 14px;
+      font-weight: 400;
+      margin-top: 2px;
+      letter-spacing: 0.3px;
+    }
+
+    /* CONTENT AREA */
+    .content {
+      padding: 24px 16px 40px;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    /* ACCORDION */
+    .accordion {
+      background: rgba(255,255,255,0.38);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255,255,255,0.55);
+      border-radius: 14px;
+      margin-bottom: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 16px rgba(100,140,200,0.13);
+      transition: box-shadow 0.3s;
+    }
+
+    .accordion.open {
+      box-shadow: 0 6px 24px rgba(80,120,200,0.18);
+    }
+
+    .accordion-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 18px 20px;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .accordion-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: #1a2a4a;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+    }
+
+    .chevron {
+      width: 22px;
+      height: 22px;
+      flex-shrink: 0;
+      transition: transform 0.3s ease;
+    }
+
+    .accordion.open .chevron {
+      transform: rotate(180deg);
+    }
+
+    .accordion-body {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s ease, padding 0.3s ease;
+      padding: 0 20px;
+    }
+
+    .accordion.open .accordion-body {
+      max-height: 600px;
+      padding: 0 20px 18px;
+    }
+
+    .accordion-body ol {
+      padding-left: 18px;
+    }
+
+    .accordion-body ol li {
+      font-size: 14px;
+      color: #2a3a5a;
+      line-height: 1.75;
+      margin-bottom: 8px;
+    }
+
+    .accordion.open .accordion-header {
+      border-bottom: 1px solid rgba(255,255,255,0.5);
+    }
+
+    .footer-note {
+      text-align: center;
+      color: rgba(30,50,100,0.55);
+      font-size: 12px;
+      margin-top: 24px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <div class="header">
+    <div class="header-logo">
+      <svg viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <polygon points="26,4 46,18 26,32 6,18" fill="none" stroke="white" stroke-width="2.5"/>
+        <polygon points="26,20 42,30 26,48 10,30" fill="none" stroke="white" stroke-width="2.5"/>
+        <line x1="26" y1="4" x2="26" y2="48" stroke="white" stroke-width="2.5"/>
+      </svg>
+    </div>
+    <h1>MV Accountancy</h1>
+    <p>Privacy Policy</p>
+  </div>
+
+  <!-- ACCORDIONS -->
+  <div class="content">
+
+    <div class="accordion open">
+      <div class="accordion-header" onclick="toggle(this)">
+        <span class="accordion-title">1. Data Usage</span>
+        <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="#1a2a4a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="18 15 12 9 6 15"/>
+        </svg>
+      </div>
+      <div class="accordion-body">
+        <ol>
+          <li>All data entered into the application is used solely for accounting, record-keeping, and reporting purposes.</li>
+          <li>Submitted data is accessible to the authorised administrator or accountant managing the account.</li>
+          <li>Data will not be used for any unrelated purposes without user consent.</li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="accordion">
+      <div class="accordion-header" onclick="toggle(this)">
+        <span class="accordion-title">2. Information We Collect</span>
+        <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="#1a2a4a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="18 15 12 9 6 15"/>
+        </svg>
+      </div>
+      <div class="accordion-body">
+        <ol>
+          <li>The application collects only necessary information, including user identification details and transaction data.</li>
+          <li>The application does not access or store bank account credentials or sensitive financial login information.</li>
+          <li>Personal and financial data is not sold, shared, or distributed to third parties.</li>
+          <li>All data is handled in accordance with applicable data protection standards.</li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="accordion">
+      <div class="accordion-header" onclick="toggle(this)">
+        <span class="accordion-title">3. Data Security</span>
+        <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="#1a2a4a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="18 15 12 9 6 15"/>
+        </svg>
+      </div>
+      <div class="accordion-body">
+        <ol>
+          <li>All data is stored securely using industry-standard cloud infrastructure.</li>
+          <li>Data transmission is encrypted to protect against unauthorised access.</li>
+          <li>Access to data is restricted to authorised users only.</li>
+          <li>While reasonable security measures are in place, no system can guarantee absolute security.</li>
+        </ol>
+      </div>
+    </div>
+
+    <p class="footer-note">Last updated: May 2025 &nbsp;·&nbsp; MV Accountancy</p>
+  </div>
+
+  <script>
+    function toggle(header) {
+      const accordion = header.parentElement;
+      accordion.classList.toggle('open');
+    }
+  </script>
+</body>
+</html>
